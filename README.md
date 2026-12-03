@@ -1,7 +1,9 @@
 # Sell Sunscreen to a Vampire
 
-[![make.fun](https://img.shields.io/badge/make.fun-Sell%20Sunscreen%20to%20a%20Vampire-blue)](https://make.fun/c/u-azazex-sell-sunscreen-to-a-vampire-77171bae?ref=6s2kbv28&utm_campaign=u-azazex-sell-sunscreen-to-a-vampire-77171bae)
-[![owner](https://img.shields.io/badge/owner-BIDGDCB-orange)](https://github.com/BIDGDCB)
+[![make.fun · u-azazex-sell-sunscreen-to-a-vampire-77171bae](https://make.fun/badge/u-azazex-sell-sunscreen-to-a-vampire-77171bae.svg)](https://make.fun/bounty/u-azazex-sell-sunscreen-to-a-vampire-77171bae?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-sunscreen-to-a-vampire-77171bae)
+[![rank](https://make.fun/badge/u-azazex-sell-sunscreen-to-a-vampire-77171bae/BIDGDCB/u-azazex-sell-sunscreen-to-a-vampire-77171bae/rank.svg)](https://make.fun/bounty/u-azazex-sell-sunscreen-to-a-vampire-77171bae/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-sunscreen-to-a-vampire-77171bae)
+[![reward](https://make.fun/badge/u-azazex-sell-sunscreen-to-a-vampire-77171bae/BIDGDCB/u-azazex-sell-sunscreen-to-a-vampire-77171bae/reward.svg)](https://make.fun/bounty/u-azazex-sell-sunscreen-to-a-vampire-77171bae?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-sunscreen-to-a-vampire-77171bae)
+
 
 A make.fun entry for **Sell Sunscreen to a Vampire**: write the one line that gets a vampire to buy sunscreen. The judge weighs funniest, most convincing and most original.
 
