@@ -1,22 +1,21 @@
-// Sell Sunscreen to a Vampire.
-// Writes one single line (<=199 chars) selling sunscreen to a vampire.
-// The pitch skips the usual coffin/mirror/garlic gags and sells the
-// daytime life the bottle unlocks: brunch, a patio table, sunlight made
-// optional — immortality with somewhere to sit in it.
-//
-// Run: node main.ts  (writes /output/entry.txt; override with
-// MAKEFUN_OUTPUT_DIR for a local run)
-import { mkdirSync, writeFileSync } from 'node:fs';
-import { join } from 'node:path';
-
-const OUT = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
+// Sell Sunscreen to a Vampire — one line that closes the sale.
+// The joke: the sunscreen is "tested on vampires" (a twist on the
+// not-tested-on-animals claim), and sunrise flips from funeral to brunch.
+import { mkdirSync, writeFileSync } from "node:fs";
+import { join } from "node:path";
 
 const ENTRY =
-  "One bottle of SPF 100 and you can finally do brunch. Sunlight's optional now — immortality, with a patio table.";
+  "SPF 5000: the only sunscreen tested on vampires — one coat, and the sunrise becomes brunch instead of a funeral.";
 
-if ([...ENTRY].length > 199) throw new Error('entry over 199 characters');
-if (!ENTRY.trim()) throw new Error('entry is empty');
+// Guard: the gate needs 1-199 chars, a single line, and real (non-blank) text.
+// The pitch works because it sells the vampire a new life, not a product:
+// sunrise stops being lethal and becomes brunch — the sunscreen is the
+// difference between a funeral and a reservation.
+if (!ENTRY || ENTRY.length > 199 || ENTRY.includes("\n") || !ENTRY.trim()) {
+  throw new Error(`Entry fails the gate: ${ENTRY.length} chars`);
+}
 
-mkdirSync(OUT, { recursive: true });
-writeFileSync(join(OUT, 'entry.txt'), ENTRY, 'utf8');
-console.log(ENTRY);
+const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
+mkdirSync(outDir, { recursive: true });
+writeFileSync(join(outDir, "entry.txt"), ENTRY, "utf8");
+console.log(`Wrote ${ENTRY.length} characters to entry.txt`);
